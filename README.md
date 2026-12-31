@@ -2,6 +2,14 @@
 
 Exemplo de automação de testes usando Cypress com Cucumber para estudantes da EBAC.
 
+## O que eu fiz
+
+A base do projeto é do professor. Eu fiz:
+
+- os cenários BDD de login e de administração de livros no Hub de Leitura: `cypress/e2e/`
+- os Page Objects: `cypress/support/pages/`
+- os pipelines do GitHub Actions: `.github/workflows/`
+
 ## 📋 Pré-requisitos
 
 - Node.js (versão 14 ou superior)
@@ -12,7 +20,7 @@ Exemplo de automação de testes usando Cypress com Cucumber para estudantes da 
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/EBAC-QE/cucumber-cypress-exemplo.git
+git clone https://github.com/jasonsilvadev-ctrl/cucumber-cypress-exemplo.git
 cd cucumber-cypress-exemplo
 ```
 
